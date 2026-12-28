@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>personal-vault · Private backups</title>
+  <link rel="stylesheet" href="./style.css?v=1">
+</head>
+<body>
+  <header><a href="./"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><path d="M12 4v4m0 8v4M4 12h4m8 0h4"/></svg>personal-vault</a><a href="./privacy.html">Privacy policy</a></header>
+  <main>
+    <p class="tag">Personal backup utility</p>
+    <h1>Private files. Recoverable copies.</h1>
+    <p>personal-vault is a private tool for backing up and recovering the owner’s files using Google Drive. It runs on the owner’s devices, not on this website.</p>
+    <h2>How it uses Google Drive</h2>
+    <p>The owner authorizes rclone to connect to Drive. For scheduled note backups, the tool creates a database snapshot, encrypts it locally and uploads a dated copy.</p>
+    <p>It reads back copies to verify that they can be restored. Deleting a note does not delete older snapshots. The retention schedule removes expired backups separately.</p>
+    <h2>Who can use it?</h2>
+    <p>This is a personal installation, not a public storage service. There is no sign-up or file access on this site.</p>
+    <a class="cta" href="./privacy.html">Read the privacy policy →</a>
+  </main>
+  <footer><a href="https://github.com/personal-vault-tools/personal-vault-tools.github.io/issues">Contact the maintainer</a> · Do not post private data in public issues.</footer>
+</body>
+</html>
